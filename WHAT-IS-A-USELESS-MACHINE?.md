@@ -1,0 +1,1 @@
+A useless machine or useless box is a device whose function is to relieve stress and entertain. This tool is often found in offices, homes and corporate workplaces.
